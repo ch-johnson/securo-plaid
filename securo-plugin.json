@@ -5,7 +5,7 @@
     "en": "Sync US, Canadian, and UK bank accounts, credit cards, student loans, mortgages, and investment holdings through the Plaid API using Hosted Link.",
     "pt-BR": "Sincronize contas bancárias, cartões de crédito, financiamentos e investimentos via API do Plaid usando Hosted Link."
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": "https://github.com/ch-johnson/securo-plaid",
   "license": "AGPL-3.0-only",
   "min_securo_version": "0.26.0",
